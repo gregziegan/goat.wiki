@@ -10,8 +10,8 @@ The boxes are the discrete states the editor can have.
        +------------------+         +------------------+         +------------------+
        |                  |         |                  |         |                  | <--------+
        |                  |         |                  | <-------+                  |          |
-+--->  |    ReadyToDraw   +-------> |    Drawing       |         |     Selected     |          |
-|      |                  |         |    Annotation    |         |     Annotation   |          |
++--->  |    NotSelecting  +-------> |    Drawing       |         |     Selecting    |          |
+|      |                  |         |                  |         |                  |          |
 |      |                  | <-------+                  +----+    |                  | <----+   |
 |      |                  |         |                  |    |  +-+                  |      |   |
 |      +------------------+         +------------------+    |  | +------------------+      |   |
@@ -24,8 +24,8 @@ The boxes are the discrete states the editor can have.
 |      +------------------+         +------------------+    |    +------------------+      |   |
 |      |                  |         |                  |    |    |                  |      |   |
 |      |                  |         |                  |    |    |                  |      |   |
-|      |   Moving         |         |    Resizing      |    +--> |    Editing       |      |   |
-|      |   Annotation     |         |    Annotation    |         |    A Textbox     |      |   |
+|      |   Moving         |         |    Resizing      |    +--> |    EditingText   |      |   |
+|      |                  |         |                  |         |                  |      |   |
 |      |                  |         |                  |         |                  |      |   |
 |      |                  |         |                  |         |                  |      |   |
 |      +----+-------------+         +--------------+---+         +------------------+      |   |
